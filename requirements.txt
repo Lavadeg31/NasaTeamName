@@ -1,0 +1,18 @@
+# NASA Exoplanet Detection System - Core Requirements
+# Essential packages for running the application
+
+# Data handling and ML
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+joblib>=1.1.0
+
+# Web framework and API
+dash>=2.0.0
+flask>=2.0.0
+plotly>=5.0.0
+
+# Optional: For model training and development
+# matplotlib>=3.5.0
+# seaborn>=0.11.0  
+# jupyter>=1.0.0
